@@ -42,11 +42,20 @@ export const metadata: Metadata = {
     siteName: "OpenDroneDiary",
     title: "OpenDroneDiary - オープンソースドローン飛行日誌管理ツール",
     description: "飛行記録・日常点検・点検整備を機体ごとに管理。点検期限の確認、CSV出力、携行用印刷にも対応したオープンソースのドローン飛行日誌です。",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "OpenDroneDiary - オープンソース ドローン飛行日誌",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "OpenDroneDiary - オープンソースドローン飛行日誌管理ツール",
     description: "飛行記録・日常点検・点検整備を機体ごとに管理。点検期限の確認、CSV出力、携行用印刷にも対応したオープンソースのドローン飛行日誌です。",
+    images: ["/og-image.png"],
   },
   metadataBase: new URL("https://open-drone-diary.com/"),
   alternates: {
