@@ -5,6 +5,7 @@ import Footer from "../components/Footer";
 export const metadata: Metadata = {
   title: "よくある質問",
   description: "OpenDroneDiaryについてよくある質問とその回答",
+  alternates: { canonical: "/faq" },
 };
 
 export default function FAQ() {

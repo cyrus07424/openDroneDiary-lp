@@ -5,6 +5,7 @@ import Footer from "../components/Footer";
 export const metadata: Metadata = {
   title: "プライバシーポリシー",
   description: "OpenDroneDiaryのプライバシーポリシーについて",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function Privacy() {

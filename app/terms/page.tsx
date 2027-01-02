@@ -5,6 +5,7 @@ import Footer from "../components/Footer";
 export const metadata: Metadata = {
   title: "利用規約",
   description: "OpenDroneDiaryの利用規約について",
+  alternates: { canonical: "/terms" },
 };
 
 export default function Terms() {
